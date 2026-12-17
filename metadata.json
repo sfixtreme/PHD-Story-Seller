@@ -1,0 +1,8 @@
+{
+  "name": "PHD Story Seller",
+  "description": "AI-powered product storytelling platform for generating, refining, and organizing high-converting social narratives across Facebook, TikTok, Instagram, and WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

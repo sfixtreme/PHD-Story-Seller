@@ -1,0 +1,34 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Dashboard — Initial Screen
+2. Story Generator
+3. Generated Stories
+4. Story Collection
+
+### Navigation Flow
+- Story Collection:
+  - Element (xpath: `//nav//a[contains(., 'Dashboard')]`) → Dashboard (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Generator')]`) → Story Generator (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Stories')]`) → Generated Stories (none transition)
+- Story Generator:
+  - Element (xpath: `//button[@id='generate-btn']`) → Generated Stories (push transition)
+  - Element (xpath: `//nav//a[contains(., 'Dashboard')]`) → Dashboard (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Stories')]`) → Generated Stories (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Collection')]`) → Story Collection (none transition)
+- Dashboard:
+  - Element (xpath: `//button[contains(., 'Create New Story')]`) → Story Generator (push transition)
+  - Element (xpath: `//button[contains(text(), 'View all')]`) → Story Collection (push transition)
+  - Element (xpath: `//button[contains(text(), 'Generate Story')]`) → Story Generator (push transition)
+  - Element (xpath: `//button[contains(text(), 'See all')]`) → Generated Stories (push transition)
+  - Element (xpath: `//nav//a[contains(., 'Generator')]`) → Story Generator (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Stories')]`) → Generated Stories (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Collection')]`) → Story Collection (none transition)
+- Generated Stories:
+  - Element (xpath: `//nav//a[contains(., 'Dashboard')]`) → Dashboard (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Generator')]`) → Story Generator (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Collection')]`) → Story Collection (none transition)
+
+Make sure the screen are connected as defined in the navigation flow.

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHD STORY SELLER — Collection</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#574500",
+            "surface": "#f7f9fb",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed": "#241a00",
+            "on-surface-variant": "#45464d",
+            "tertiary-container": "#2a1700",
+            "surface-container-lowest": "#ffffff",
+            "on-background": "#191c1e",
+            "primary-container": "#131b2e",
+            "error-container": "#ffdad6",
+            "secondary-container": "#fed65b",
+            "error": "#ba1a1a",
+            "surface-container": "#eceef0",
+            "on-primary-fixed-variant": "#3f465c",
+            "on-tertiary-fixed-variant": "#653e00",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-tertiary-container": "#b87500",
+            "primary": "#000000",
+            "surface-bright": "#f7f9fb",
+            "tertiary": "#000000",
+            "inverse-primary": "#bec6e0",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#bec6e0",
+            "outline": "#76777d",
+            "secondary-fixed": "#ffe088",
+            "surface-variant": "#e0e3e5",
+            "surface-dim": "#d8dadc",
+            "outline-variant": "#c6c6cd",
+            "secondary-fixed-dim": "#e9c349",
+            "on-primary-container": "#7c839b",
+            "surface-container-high": "#e6e8ea",
+            "inverse-surface": "#2d3133",
+            "primary-fixed": "#dae2fd",
+            "on-surface": "#191c1e",
+            "inverse-on-surface": "#eff1f3",
+            "background": "#f7f9fb",
+            "surface-tint": "#565e74",
+            "surface-container-low": "#f2f4f6",
+            "on-tertiary-fixed": "#2a1700",
+            "on-primary-fixed": "#131b2e",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "secondary": "#735c00",
+            "on-secondary-container": "#745c00",
+            "on-error": "#ffffff",
+            "tertiary-fixed": "#ffddb8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "0.75rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "display-lg-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .card-shadow {
+      box-shadow: 0 4px 12px rgba(19, 27, 46, 0.05);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24 antialiased">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-4 py-3">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface font-extrabold tracking-tight">PHD STORY SELLER</span>
+</div>
+<button aria-label="Notifications" class="relative w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="notifications">notifications</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary-container ring-2 ring-surface-container-lowest"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="px-4 pt-5 space-y-6 max-w-md mx-auto">
+<!-- Page Header -->
+<section class="flex items-end justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold tracking-wider">PANDUAN HIDUP DIGITAL</p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container mt-0.5">Story Collection</h1>
+</div>
+<div class="flex items-center gap-1.5 bg-secondary-fixed/60 text-on-secondary-fixed-variant px-3 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-semibold">12 Saved</span>
+</div>
+</section>
+<!-- Search Bar & Filter Chips -->
+<section class="space-y-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg pl-11 pr-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-surface-variant transition-all" id="collectionSearch" placeholder="Search saved stories or products..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5" id="filterChips">
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-primary-container text-on-primary transition-all active:scale-95" data-filter="all" type="button">
+          All
+        </button>
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container transition-all active:scale-95" data-filter="stories" type="button">
+          Saved Stories
+        </button>
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container transition-all active:scale-95" data-filter="products" type="button">
+          Saved Products
+        </button>
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container transition-all active:scale-95" data-filter="Facebook" type="button">
+          Facebook
+        </button>
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container transition-all active:scale-95" data-filter="TikTok" type="button">
+          TikTok
+        </button>
+<button class="filter-chip shrink-0 rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container transition-all active:scale-95" data-filter="WhatsApp" type="button">
+          WhatsApp
+        </button>
+</div>
+</section>
+<!-- Saved Products Section -->
+<section class="space-y-3" id="savedProductsSection">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-primary-container">Saved Products</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Active</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Product Card 1 -->
+<article class="product-card bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 card-shadow flex flex-col justify-between gap-3 hover:border-primary-container transition-all" data-category="tech &amp; gadgets" data-name="aerocharge 200w">
+<div class="flex items-start justify-between gap-2">
+<div class="w-10 h-10 rounded-lg bg-primary-container/5 border border-outline-variant/50 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]" data-icon="bolt">bolt</span>
+</div>
+<span class="inline-flex items-center gap-1 bg-secondary-fixed/70 text-on-secondary-fixed-variant px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              5 stories
+            </span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary-container leading-snug">AeroCharge 200W</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Tech &amp; Gadgets</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="product-card bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 card-shadow flex flex-col justify-between gap-3 hover:border-primary-container transition-all" data-category="skincare &amp; beauty" data-name="organic matcha serum">
+<div class="flex items-start justify-between gap-2">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed/40 border border-secondary-fixed-dim/40 flex items-center justify-center text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="spa">spa</span>
+</div>
+<span class="inline-flex items-center gap-1 bg-secondary-fixed/70 text-on-secondary-fixed-variant px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              4 stories
+            </span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary-container leading-snug">Organic Matcha Serum</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Skincare &amp; Beauty</p>
+</div>
+</article>
+</div>
+</section>
+<!-- Saved Stories Section -->
+<section class="space-y-3" id="savedStoriesSection">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-primary-container">Saved Stories</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="storyCountLabel">3 Stories</span>
+</div>
+<div class="space-y-3" id="storiesList">
+<!-- Story Card 1 -->
+<article class="story-card bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 card-shadow space-y-3 transition-all" data-platform="Facebook" data-search="stop carrying three bulky chargers aerocharge 200w problem-agitate-solve facebook">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 bg-secondary-fixed/70 text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Problem-Agitate-Solve
+            </span>
+<span class="inline-flex items-center gap-1 bg-primary-container text-on-primary px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+              Facebook
+            </span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary-container leading-snug">
+              Stop Carrying Three Bulky Chargers Everywhere You Travel
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 line-clamp-2">
+              Tired of tangled cables and dead laptop batteries at the cafe? AeroCharge 200W powers your MacBook, phone, and tablet simultaneously in half the size...
+            </p>
+</div>
+<div class="pt-2.5 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">AeroCharge 200W</span>
+<div class="flex items-center gap-2">
+<button class="edit-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-primary-container hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Edit</span>
+</button>
+<button class="delete-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container/50 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Story Card 2 -->
+<article class="story-card bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 card-shadow space-y-3 transition-all" data-platform="TikTok" data-search="3-second morning glow routine organic matcha serum hook-story-offer tiktok">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 bg-secondary-fixed/70 text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Hook-Story-Offer
+            </span>
+<span class="inline-flex items-center gap-1 bg-primary-container text-on-primary px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+              TikTok
+            </span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary-container leading-snug">
+              My 3-Second Morning Glow Routine That Fixed Dull Skin
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 line-clamp-2">
+              I used to layer five different creams before work until I tried Organic Matcha Serum. One drop calms redness and locks in hydration all day...
+            </p>
+</div>
+<div class="pt-2.5 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Organic Matcha Serum</span>
+<div class="flex items-center gap-2">
+<button class="edit-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-primary-container hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Edit</span>
+</button>
+<button class="delete-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container/50 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Story Card 3 -->
+<article class="story-card bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 card-shadow space-y-3 transition-all" data-platform="WhatsApp" data-search="flash vip restock aerocharge 200w direct-response whatsapp">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 bg-secondary-fixed/70 text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Direct-Response
+            </span>
+<span class="inline-flex items-center gap-1 bg-primary-container text-on-primary px-2.5 py-0.5 rounded-full font-label-sm text-label-sm">
+              WhatsApp
+            </span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary-container leading-snug">
+              VIP Restock Alert: Last 15 Units of AeroCharge 200W
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5 line-clamp-2">
+              Hey [Name], our fastest-selling GaN charger just landed back in stock. Reply "FAST" before midnight to claim your 20% VIP bundle discount...
+            </p>
+</div>
+<div class="pt-2.5 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">AeroCharge 200W</span>
+<div class="flex items-center gap-2">
+<button class="edit-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-primary-container hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Edit</span>
+</button>
+<button class="delete-story-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container/50 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State -->
+<div class="hidden bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-6 text-center space-y-2" id="emptyState">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant" data-icon="collections_bookmark">collections_bookmark</span>
+<p class="font-title-md text-title-md text-primary-container">No matching items found</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Try another keyword or clear your active filter.</p>
+</div>
+</section>
+</main>
+<!-- Toast Notification -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-primary-container text-on-primary px-4 py-2.5 rounded-full shadow-lg font-label-lg text-label-lg items-center gap-2" id="toast">
+<span class="material-symbols-outlined text-[16px] text-secondary-container" data-icon="check_circle">check_circle</span>
+<span id="toastMessage">Action completed</span>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-2 bg-surface-container-lowest dark:bg-inverse-surface shadow-lg dark:shadow-none">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm text-label-sm mt-0.5">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-0.5">Generator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="article">article</span>
+<span class="font-label-sm text-label-sm mt-0.5">Stories</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="collections_bookmark" style="font-variation-settings: 'FILL' 1;">collections_bookmark</span>
+<span class="font-label-sm text-label-sm mt-0.5">Collection</span>
+</a>
+</nav>
+<script>
+    (function () {
+      const searchInput = document.getElementById('collectionSearch');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const productsSection = document.getElementById('savedProductsSection');
+      const storiesSection = document.getElementById('savedStoriesSection');
+      const productCards = document.querySelectorAll('.product-card');
+      const storyCards = document.querySelectorAll('.story-card');
+      const storyCountLabel = document.getElementById('storyCountLabel');
+      const emptyState = document.getElementById('emptyState');
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+
+      let activeFilter = 'all';
+      let toastTimer;
+
+      function showToast(msg) {
+        toastMessage.textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 2200);
+      }
+
+      function applyFilters() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleProducts = 0;
+        let visibleStories = 0;
+
+        const showProductsSection = activeFilter === 'all' || activeFilter === 'products';
+        const showStoriesSection = activeFilter !== 'products';
+
+        productsSection.classList.toggle('hidden', !showProductsSection);
+        storiesSection.classList.toggle('hidden', !showStoriesSection);
+
+        if (showProductsSection) {
+          productCards.forEach(card => {
+            const text = (card.dataset.name + ' ' + card.dataset.category).toLowerCase();
+            const match = !query || text.includes(query);
+            card.classList.toggle('hidden', !match);
+            if (match) visibleProducts++;
+          });
+          if (visibleProducts === 0 && query) {
+            productsSection.classList.add('hidden');
+          }
+        }
+
+        if (showStoriesSection) {
+          document.querySelectorAll('.story-card').forEach(card => {
+            const platform = card.dataset.platform;
+            const text = card.dataset.search.toLowerCase();
+            const matchesPlatform =
+              activeFilter === 'all' ||
+              activeFilter === 'stories' ||
+              platform === activeFilter;
+            const matchesQuery = !query || text.includes(query);
+            const isVisible = matchesPlatform && matchesQuery;
+            card.classList.toggle('hidden', !isVisible);
+            if (isVisible) visibleStories++;
+          });
+          storyCountLabel.textContent = `${visibleStories} ${visibleStories === 1 ? 'Story' : 'Stories'}`;
+          emptyState.classList.toggle('hidden', visibleStories > 0);
+        }
+      }
+
+      filterChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.dataset.filter;
+          filterChips.forEach(c => {
+            c.classList.remove('bg-primary-container', 'text-on-primary');
+            c.classList.add('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          });
+          chip.classList.add('bg-primary-container', 'text-on-primary');
+          chip.classList.remove('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      document.querySelectorAll('.edit-story-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          showToast('Opening story editor...');
+        });
+      });
+
+      document.querySelectorAll('.delete-story-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.story-card');
+          card.style.opacity = '0';
+          card.style.transform = 'scale(0.97)';
+          setTimeout(() => {
+            card.remove();
+            applyFilters();
+            showToast('Story removed from collection');
+          }, 180);
+        });
+      });
+    })();
+  </script>
+</body></html>

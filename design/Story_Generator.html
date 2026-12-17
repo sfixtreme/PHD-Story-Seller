@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHD STORY SELLER — Story Generator</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#574500",
+            "surface": "#f7f9fb",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed": "#241a00",
+            "on-surface-variant": "#45464d",
+            "tertiary-container": "#2a1700",
+            "surface-container-lowest": "#ffffff",
+            "on-background": "#191c1e",
+            "primary-container": "#131b2e",
+            "error-container": "#ffdad6",
+            "secondary-container": "#fed65b",
+            "error": "#ba1a1a",
+            "surface-container": "#eceef0",
+            "on-primary-fixed-variant": "#3f465c",
+            "on-tertiary-fixed-variant": "#653e00",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-tertiary-container": "#b87500",
+            "primary": "#000000",
+            "surface-bright": "#f7f9fb",
+            "tertiary": "#000000",
+            "inverse-primary": "#bec6e0",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#bec6e0",
+            "outline": "#76777d",
+            "secondary-fixed": "#ffe088",
+            "surface-variant": "#e0e3e5",
+            "surface-dim": "#d8dadc",
+            "outline-variant": "#c6c6cd",
+            "secondary-fixed-dim": "#e9c349",
+            "on-primary-container": "#7c839b",
+            "surface-container-high": "#e6e8ea",
+            "inverse-surface": "#2d3133",
+            "primary-fixed": "#dae2fd",
+            "on-surface": "#191c1e",
+            "inverse-on-surface": "#eff1f3",
+            "background": "#f7f9fb",
+            "surface-tint": "#565e74",
+            "surface-container-low": "#f2f4f6",
+            "on-tertiary-fixed": "#2a1700",
+            "on-primary-fixed": "#131b2e",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "secondary": "#735c00",
+            "on-secondary-container": "#745c00",
+            "on-error": "#ffffff",
+            "tertiary-fixed": "#ffddb8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "0.75rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "display-lg-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-4 py-3 max-w-2xl mx-auto">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-secondary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-extrabold tracking-tight text-on-surface dark:text-inverse-on-surface">PHD STORY SELLER</span>
+</div>
+<button aria-label="Notifications" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary-container ring-2 ring-surface-container-lowest"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-2xl mx-auto px-4 pt-5 space-y-6">
+<!-- Page Intro -->
+<section class="flex items-start justify-between gap-3">
+<div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Panduan Hidup Digital
+        </div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">AI Story Generator</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Turn product specs into high-converting Malaysian &amp; global sales stories.</p>
+</div>
+</section>
+<!-- 1) Product Details Form -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/50 space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">inventory_2</span>
+<h2 class="font-title-lg text-title-lg text-on-surface">Product Details</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 1 of 3</span>
+</div>
+<div class="space-y-3.5">
+<!-- Product Name -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="product-name">Product Name</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="product-name" placeholder="e.g. AeroCharge 200W Smartphone Charger" type="text"/>
+</div>
+<!-- Product Category -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="product-category">Product Category</label>
+<select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="product-category">
+<option value="">Select a category</option>
+<option selected="" value="electronics">Electronics &amp; Gadgets</option>
+<option value="beauty">Beauty &amp; Skincare</option>
+<option value="fashion">Fashion &amp; Apparel</option>
+<option value="health">Health &amp; Wellness</option>
+<option value="digital">Digital Products &amp; Courses</option>
+<option value="food">Food &amp; Beverage</option>
+</select>
+</div>
+<!-- Product Description + AI Tip -->
+<div>
+<div class="flex items-center justify-between mb-1.5">
+<label class="block font-label-lg text-label-lg text-on-surface" for="product-desc">Product Description</label>
+</div>
+<textarea class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="product-desc" placeholder="Briefly describe what your product does..." rows="3"></textarea>
+<div class="mt-1.5 flex items-center gap-1.5 text-on-secondary-container bg-secondary-fixed/40 px-2.5 py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">tips_and_updates</span>
+<span class="font-label-sm text-label-sm">Short info is okay—AI turns specs into customer benefits</span>
+</div>
+</div>
+<!-- Product Features -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="product-features">Product Features</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="product-features" placeholder="e.g. 200W GaN tech, 4 USB-C ports, smart heat control" type="text"/>
+</div>
+<!-- Product Benefits -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="product-benefits">Product Benefits</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="product-benefits" placeholder="e.g. Charges laptop &amp; phone to 80% in 20 mins, zero clutter" type="text"/>
+</div>
+<!-- Target Audience -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="target-audience">Target Audience</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="target-audience" placeholder="e.g. Busy professionals, travelers, remote workers" type="text"/>
+</div>
+<!-- Price & Special Offer -->
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="selling-price">Selling Price <span class="text-outline font-normal">(optional)</span></label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="selling-price" placeholder="e.g. RM149" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="special-offer">Special Offer <span class="text-outline font-normal">(optional)</span></label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-surface-container-high focus:outline-none transition-all" id="special-offer" placeholder="e.g. Free 100W Cable" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2) Story Style Selector -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/50 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">style</span>
+<h2 class="font-title-lg text-title-lg text-on-surface">Story Style Selector</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 2 of 3</span>
+</div>
+<div class="flex flex-wrap gap-2" id="story-style-group">
+<button class="chip-btn active rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-primary-container text-on-primary border border-primary-container transition-all active:scale-95" data-chip="style" type="button">Problem to Solution</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Emotional Storytelling</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Lifestyle Story</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Before &amp; After</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Customer POV</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Soft Selling</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Hard Selling</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Curiosity Hook</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Viral Marketing Story</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="style" type="button">Educational Story</button>
+</div>
+</section>
+<!-- 3) Output Settings -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/50 space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">tune</span>
+<h2 class="font-title-lg text-title-lg text-on-surface">Output Settings</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 3 of 3</span>
+</div>
+<!-- Number of Stories Segmented Control -->
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface mb-2">Number of Stories</span>
+<div class="grid grid-cols-3 gap-1 p-1 bg-surface-container-low rounded-lg border border-outline-variant/50" id="count-segmented">
+<button class="seg-btn py-2 rounded-md font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-all" data-seg="count" type="button">3</button>
+<button class="seg-btn active py-2 rounded-md font-title-md text-title-md bg-surface-container-lowest text-primary-container shadow-sm transition-all" data-seg="count" type="button">5</button>
+<button class="seg-btn py-2 rounded-md font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-all" data-seg="count" type="button">10</button>
+</div>
+</div>
+<!-- Language Selector -->
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface mb-2">Language</span>
+<div class="grid grid-cols-3 gap-2" id="lang-group">
+<button class="chip-btn active rounded-lg py-2 px-2 font-label-lg text-label-lg bg-primary-container text-on-primary border border-primary-container transition-all active:scale-95" data-chip="lang" type="button">Bahasa Melayu</button>
+<button class="chip-btn rounded-lg py-2 px-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="lang" type="button">English</button>
+<button class="chip-btn rounded-lg py-2 px-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="lang" type="button">Manglish</button>
+</div>
+</div>
+<!-- Tone Chips -->
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface mb-2">Tone</span>
+<div class="flex flex-wrap gap-2" id="tone-group">
+<button class="chip-btn active rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-primary-container text-on-primary border border-primary-container transition-all active:scale-95" data-chip="tone" type="button">Friendly</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="tone" type="button">Professional</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="tone" type="button">Funny</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="tone" type="button">Emotional</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="tone" type="button">Urgent</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="tone" type="button">Premium</button>
+</div>
+</div>
+<!-- Platform Chips -->
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface mb-2">Platform</span>
+<div class="flex flex-wrap gap-2" id="platform-group">
+<button class="chip-btn active rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-primary-container text-on-primary border border-primary-container transition-all active:scale-95" data-chip="platform" type="button">Facebook</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="platform" type="button">TikTok</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="platform" type="button">Instagram</button>
+<button class="chip-btn rounded-full px-3.5 py-1.5 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container transition-all active:scale-95" data-chip="platform" type="button">WhatsApp</button>
+</div>
+</div>
+</section>
+<!-- 4) Prominent Gold/Navy Generate Stories CTA -->
+<div class="pt-1 pb-2">
+<button class="w-full flex items-center justify-center gap-2.5 bg-secondary-container hover:bg-secondary-fixed-dim text-on-secondary-fixed font-title-lg text-title-lg py-3.5 px-5 rounded-xl shadow-md active:scale-95 transition-all duration-200" id="generate-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span>Generate Stories</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-2 bg-surface-container-lowest dark:bg-inverse-surface shadow-lg dark:shadow-none">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-full active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span class="font-label-sm text-label-sm mt-0.5">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-0.5 font-semibold">Generator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-full active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">article</span>
+<span class="font-label-sm text-label-sm mt-0.5">Stories</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-full active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">collections_bookmark</span>
+<span class="font-label-sm text-label-sm mt-0.5">Collection</span>
+</a>
+</nav>
+<script>
+    // Single-select chip groups
+    document.querySelectorAll('[data-chip]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const group = btn.getAttribute('data-chip');
+        document.querySelectorAll(`[data-chip="${group}"]`).forEach(sibling => {
+          sibling.classList.remove('active', 'bg-primary-container', 'text-on-primary', 'border-primary-container');
+          sibling.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border-outline-variant');
+        });
+        btn.classList.add('active', 'bg-primary-container', 'text-on-primary', 'border-primary-container');
+        btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border-outline-variant');
+      });
+    });
+
+    // Segmented control
+    document.querySelectorAll('[data-seg]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const group = btn.getAttribute('data-seg');
+        document.querySelectorAll(`[data-seg="${group}"]`).forEach(sibling => {
+          sibling.classList.remove('active', 'bg-surface-container-lowest', 'text-primary-container', 'shadow-sm');
+          sibling.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('active', 'bg-surface-container-lowest', 'text-primary-container', 'shadow-sm');
+        btn.classList.remove('text-on-surface-variant');
+      });
+    });
+
+    // Generate button feedback
+    const generateBtn = document.getElementById('generate-btn');
+    generateBtn.addEventListener('click', () => {
+      const originalHTML = generateBtn.innerHTML;
+      generateBtn.disabled = true;
+      generateBtn.innerHTML = `<span class="material-symbols-outlined text-[22px] animate-spin">progress_activity</span><span>Generating Stories...</span>`;
+      setTimeout(() => {
+        generateBtn.disabled = false;
+        generateBtn.innerHTML = originalHTML;
+      }, 1500);
+    });
+  </script>
+</body></html>
